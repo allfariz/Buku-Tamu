@@ -1,7 +1,8 @@
 # Buku Tamu Kampus
 
 ## Identitas
-Nama dan NIM: Allfariz Rajih Galib / A12.2025.07350
+Nama: Allfariz Rajih Galib
+<br>NIM: A12.2025.07350
 <br>Tema: Buku Tamu
 
 ## Tujuan dan batas
