@@ -10,18 +10,18 @@
 <main>
  <h1>Buku Tamu Kampus</h1>
  <p>Semua kolom wajib diisi. Data tidak disimpan permanen.</p>
- <form action="proses.php" method="post">
+ <form action="proses.php" method="post" novalidate> <!--di ganti ini-->
  <label for="nama">Nama</label>
  <input id="nama" name="nama" type="text"
- required maxlength="80">
+ required maxlength="">
 
  <label for="email">Email</label>
  <input id="email" name="email" type="email"
- required maxlength="120">
+ required maxlength="">
 
  <label for="pesan">Pesan maksimal 500 karakter</label>
  <textarea id="pesan" name="pesan" rows="5"
- required maxlength="500"></textarea>
+ required maxlength=""></textarea>
 
  <button type="submit">Kirim</button>
  </form>
