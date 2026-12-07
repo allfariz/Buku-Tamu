@@ -63,5 +63,25 @@ Tidak ada kendala berarti pada minggu 9 dan 10. Semua uji sesuai harapan.
 ## Kendala dan perbaikan
 Tidak ada kendala berarti pada minggu 11. Semua uji sesuai harapan.
 
+### Minggu 12
+Pengujian server memakai `novalidate` dan pelepasan `maxlength` sementara.
+Atribut itu sudah dipulihkan setelah pengujian.
+
+| ID | Input / tindakan | Harapan | Hasil aktual | Status |
+|----|------------------|---------|--------------|--------|
+| W12-01 | Rani; rani@ex.com; halo kampus | Sukses; 200 | Tampil "Data berhasil diterima" dengan tiga nilai sesuai isian | L |
+| W12-02 | Nama hanya spasi; lainnya valid | Nama ditolak; 422 | Muncul "Nama wajib diisi, maksimal 80 karakter."; status 422 (cek) | L |
+| W12-03 | Email rani@; lainnya valid | Email ditolak; 422 | Muncul "Email belum valid atau terlalu panjang."; status 422 | L |
+| W12-04 | Pesan kosong; lainnya valid | Pesan ditolak; 422 | Muncul "Pesan wajib diisi, maksimal 500 karakter."; status 422 (cek) | L |
+| W12-05a | Nama 80 huruf A | Lolos validasi panjang | Data diterima; status 200 (cek) | L |
+| W12-05b | Nama 81 huruf A | Ditolak; 422 | Muncul pesan nama; status 422 (cek) | L |
+| W12-06a | Pesan 500 huruf A | Lolos validasi panjang | Data diterima; status 200 (cek) | L |
+| W12-06b | Pesan 501 huruf A | Ditolak; 422 | Muncul pesan pesan; status 422 (cek) | L |
+| W12-07a | Email 120 karakter | Lolos validasi panjang | Data diterima; status 200 (cek) | L |
+| W12-07b | Email 121 karakter | Ditolak; 422 | Muncul pesan email; status 422 (cek) | L |
+| W12-08 | Pesan `<b>Halo</b>` | Tag tampil literal | Tampil sebagai teks, tidak menjadi tebal (cek) | L |
+| W12-09 | Buka proses.php dari address bar | Ditolak; 405 | Tampil "Gunakan form untuk mengirim data."; Network menunjukkan GET 405 | L |
+| Gabungan | Nama spasi; email rani@; pesan kosong | Tiga pesan error; 422 | Tampil tiga pesan error sekaligus; status 422 | L |
+
 ## Luaran
 Tautan repository: https://github.com/allfariz/Buku-Menu
