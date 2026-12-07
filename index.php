@@ -13,15 +13,15 @@
  <form action="proses.php" method="post" novalidate> <!--di ganti ini-->
  <label for="nama">Nama</label>
  <input id="nama" name="nama" type="text"
- required maxlength="">
+ required maxlength="80">
 
  <label for="email">Email</label>
  <input id="email" name="email" type="email"
- required maxlength="">
+ required maxlength="120">
 
  <label for="pesan">Pesan maksimal 500 karakter</label>
  <textarea id="pesan" name="pesan" rows="5"
- required maxlength=""></textarea>
+ required maxlength="500"></textarea>
 
  <button type="submit">Kirim</button>
  </form>

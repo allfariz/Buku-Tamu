@@ -83,5 +83,10 @@ Atribut itu sudah dipulihkan setelah pengujian.
 | W12-09 | Buka proses.php dari address bar | Ditolak; 405 | Tampil "Gunakan form untuk mengirim data."; Network menunjukkan GET 405 | L |
 | Gabungan | Nama spasi; email rani@; pesan kosong | Tiga pesan error; 422 | Tampil tiga pesan error sekaligus; status 422 | L |
 
+## Pemulihan setelah pengujian
+novalidate dihapus dari pembuka form. maxlength dipulihkan (nama 80, email 120,
+pesan 500) dan required tetap ada. Kiriman normal diuji ulang dan berhasil.
+
 ## Luaran
 Tautan repository: https://github.com/allfariz/Buku-Menu
+Tautan video
