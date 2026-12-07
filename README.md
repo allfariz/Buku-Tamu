@@ -2,7 +2,7 @@
 
 ## Identitas
 Nama dan NIM: Allfariz Rajih Galib / A12.2025.07350
-Tema: Buku Tamu
+<b>Tema: Buku Tamu
 
 ## Tujuan dan batas
 Membuat form buku tamu (nama, email, pesan) yang dikirim ke PHP
